@@ -223,6 +223,8 @@ class Plugin:
             self.hid_fd = None
 
     def _on_hid_readable(self):
+        if self.hid_fd is None:
+            return
         try:
             report = os.read(self.hid_fd, 64)
         except BlockingIOError:
