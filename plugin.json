@@ -1,0 +1,10 @@
+{
+  "name": "ScreenBlank",
+  "author": "brunocasado",
+  "flags": [],
+  "api_version": 2,
+  "publish": {
+    "tags": ["screen", "utility"],
+    "description": "Turns the Deck screen off while the controller keeps working normally."
+  }
+}
