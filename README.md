@@ -29,6 +29,17 @@ Quick Access Menu (...) -> Decky -> **ScreenBlank** -> **Turn screen off**.
 - Any button, D-pad, bumper, back button, stick click or trigger wakes the screen again.
 - After a sleep/wake cycle the screen comes back by itself.
 
+## Wake inputs
+
+Quick Access Menu (...) -> Decky -> ScreenBlank -> **Wake inputs**. Every input can wake the screen independently:
+
+- **Double-press power to toggle**: double press turns the screen off, and on again (a single press still sleeps after a short delay).
+- **A / B / X / Y**, **D-pad**, **L1 / R1**, **L4 / L5 / R4 / R5**, **View / Menu**, **Steam / QAM**, **L3 / R3**: buttons.
+- **Sticks and triggers**: moving a stick past ~40 % or pulling a trigger past ~25 %.
+- **Trackpads**: touching or clicking either trackpad.
+
+The wake press is not swallowed: it also reaches Steam and the running game (ScreenBlank never grabs the controller).
+
 ## How it works
 
 - Blank/unblank: `gamescopectl drm_sleep_internal_screen 1` / `0`.
