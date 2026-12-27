@@ -1,0 +1,8 @@
+{
+  "name": "decky-screen-blank",
+  "version": "0.1.1",
+  "description": "Decky Loader plugin that turns the Steam Deck screen off while the controller keeps working normally.",
+  "type": "module",
+  "author": "brunocasado",
+  "license": "MIT"
+}
