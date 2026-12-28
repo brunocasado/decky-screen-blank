@@ -106,20 +106,16 @@ function ScreenBlankIcon() {
 
 // ---- Panel -------------------------------------------------------------------------------------
 const TOGGLES = [
-    {
-        key: "power_double_tap",
-        label: "Double-press power to toggle",
-        description: "Double press turns the screen off, and on again.",
-    },
-    { key: "wake_face", label: "A / B / X / Y", description: "Face buttons." },
-    { key: "wake_dpad", label: "D-pad", description: "Directional pad." },
-    { key: "wake_shoulders", label: "L1 / R1", description: "Shoulder bumpers." },
-    { key: "wake_back", label: "L4 / L5 / R4 / R5", description: "Back buttons." },
-    { key: "wake_menu", label: "View / Menu", description: "Small menu buttons." },
-    { key: "wake_steam", label: "Steam / QAM", description: "Steam and Quick Access buttons." },
-    { key: "wake_stick_clicks", label: "L3 / R3", description: "Stick clicks." },
-    { key: "wake_analog", label: "Sticks and triggers", description: "Moving a stick or pulling a trigger." },
-    { key: "wake_touchpads", label: "Trackpads", description: "Touching or clicking either trackpad." },
+    { key: "power_double_tap", label: "Double-press power" },
+    { key: "wake_face", label: "A / B / X / Y" },
+    { key: "wake_dpad", label: "D-pad" },
+    { key: "wake_shoulders", label: "L1 / R1" },
+    { key: "wake_back", label: "L4 / L5 / R4 / R5" },
+    { key: "wake_menu", label: "View / Menu" },
+    { key: "wake_steam", label: "Steam / QAM" },
+    { key: "wake_stick_clicks", label: "L3 / R3" },
+    { key: "wake_analog", label: "Sticks and triggers", description: "Stick past 40%, trigger past 25%." },
+    { key: "wake_touchpads", label: "Trackpads" },
 ];
 
 function Content() {
